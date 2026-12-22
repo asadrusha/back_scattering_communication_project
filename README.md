@@ -182,7 +182,3 @@ title('Energy Comparison per Transmission (Log Scale)');
 - **Advantages:** Microwatt-scale operation, reduced battery waste, simpler RF front-end (no active carrier oscillator/PA on the tag), and strong scalability for massive IoT.
 - **Applications:** Battery-free smart home sensors, supply-chain/RFID tracking, wearable health monitors, environmental/climate sensing, underwater & drone systems, and green 5G/6G networks.
 - **Trade-offs:** Shorter communication range, lower data rates, and sensitivity to ambient RF interference.
-
-
-, J., Li, G.: *An overview on backscatter communications*. J. Commun. Inf. Networks 4(2), 1-14 (2019). https://doi.org/10.23919/jcin.2019.8917868
-```
