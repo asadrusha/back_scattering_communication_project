@@ -177,9 +177,6 @@ set(gca, 'XTickLabel', {'Backscatter', 'Bluetooth'});
 ylabel('Energy per Transmission (Joules)');
 title('Energy Comparison per Transmission (Log Scale)');
 ```
-
----
-
 ## Key Takeaways & Applications
 
 - **Advantages:** Microwatt-scale operation, reduced battery waste, simpler RF front-end (no active carrier oscillator/PA on the tag), and strong scalability for massive IoT.
@@ -187,6 +184,5 @@ title('Energy Comparison per Transmission (Log Scale)');
 - **Trade-offs:** Shorter communication range, lower data rates, and sensitivity to ambient RF interference.
 
 
-10.1109/jmw.2021.3110058
-4. Niu, J., Li, G.: *An overview on backscatter communications*. J. Commun. Inf. Networks 4(2), 1-14 (2019). https://doi.org/10.23919/jcin.2019.8917868
+, J., Li, G.: *An overview on backscatter communications*. J. Commun. Inf. Networks 4(2), 1-14 (2019). https://doi.org/10.23919/jcin.2019.8917868
 ```
